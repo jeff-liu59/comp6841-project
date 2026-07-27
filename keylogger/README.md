@@ -1,6 +1,4 @@
-================
-  INTRODUCTION
-================
+## INTRODUCTION
 This program is a simple honest Keylogger designed for testing and educational purposes. Note that no programs are inserted into your computer unknowingly. The keylogger runs as a program in the terminal, and otherwise behaves as a malicious keylogger potentially would.
 
 More information can be found in the project report.
@@ -8,9 +6,7 @@ More information can be found in the project report.
 This file provides walkthrough of the setup for the keylogger.
 
 
-=================
-  FUNCTIONALITY
-=================
+## FUNCTIONALITY
 This keylogger supports three functions:
  1. OnPress Keyboard Logging: Steals key inputs as they are input to the keyboard
  2. Clipboard Stealing: Steals the contents of the clipboard at intervals, when updated
@@ -19,9 +15,7 @@ This keylogger supports three functions:
 These three modes can each be turned on or off in param.py, by setting ONPRESS_CHECKER, CLIPBOARD_CHECKER and SCREEN_CAPTURE to True. If they are set as False, these operations will not be performed. 
 
 
-=================
-  DATA DELIVERY
-=================
+## DATA DELIVERY
 This keylogger supports two modes of data delivery:
  1. Email: Emails a zip file containing the log directly to your inbox
  2. Google Drive: Uploads a zip file containing the log to your google drive, and emails you a link to 
@@ -30,9 +24,7 @@ This keylogger supports two modes of data delivery:
 Note that Email mode is limited by the 25mb attachment limit. When using Email mode, it is recommended that you disable the Screen Capturing operation, or select time parameters such that the system only takes around 5 screenshots per delivery loop.
 
 
-==============
-  LOOP TIMES
-==============
+## LOOP TIMES
 To support Clipboard Stealing and Screen Capturing, this keylogger makes use of multithreaded loops. The durations of these loops can be adjusted by altering the SEND_LOOP_TIME, SCREEN_CAPTURE_LOOP_TIME and CLIPBOARD_LOOP_TIME parameters. 
  1. Send Loop Time: The duration of the loop that sends the current logs to the selected delivery method and  
         clears the current log folders. Recommended to be at least 60 seconds, but can easily go to 3600 to reduce spam.
@@ -42,9 +34,7 @@ To support Clipboard Stealing and Screen Capturing, this keylogger makes use of 
         be 5 seconds regardless of other settings. 
 
 
-===========================
-  MODE SETUP: EMAIL MODE
-===========================
+## MODE SETUP: EMAIL MODE
  1. In param.py, set the desired operations to True, and the others to False. Note that at least 1 operation must
         be set to True for the program to run. Also set the loops to their desired durations.
  2. Set the EMAIL_MODE parameter to True, and the DRIVE_MODE parameter in param.py to False.
@@ -57,9 +47,7 @@ To support Clipboard Stealing and Screen Capturing, this keylogger makes use of 
  6. Set the PASSWORD parameter in param.py to your App Password.
 
 
-===========================
-  MODE SETUP: DRIVE MODE
-===========================
+## MODE SETUP: DRIVE MODE
  1. Complete all steps in setup of Email Mode above. 
  2. Open Google Drive, and sign into the email input as the EMAIL parameter. Create a folder. This will be the 
         destination of the logs
@@ -74,9 +62,7 @@ To support Clipboard Stealing and Screen Capturing, this keylogger makes use of 
         the Google Drive Folder.
 
 
-==============
-  HOW TO USE
-==============
+## HOW TO USE
 Although the scripts will attempt to install python before running, it is recommended that you install Python prior to running the scripts. Learn more from [https://www.python.org/downloads/].
 
 After completing all setup for the desired modes, run the file with the suitable script. depending on what operating system you are on.
