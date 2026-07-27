@@ -67,6 +67,6 @@ Although the scripts will attempt to install python before running, it is recomm
 
 After completing all setup for the desired modes, run the file with the suitable script. depending on what operating system you are on.
  - MACOS: Run ./run_mac.sh from the keylogger folder
- - WINOS: Run bash run_win.ps1 from the keylogger folder using Git Bash
+ - WINOS: Run bash run_win.sh from the keylogger folder using Git Bash
 
 Note that if you are in Drive mode, on first startup, the system will open a browser window and request a sign in. This is normal behaviour, and is required to setup a token and upload the logs to your google drive. 
